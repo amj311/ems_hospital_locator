@@ -29,6 +29,8 @@ services:
       - "com.docker.compose.project=talaria-web"
     volumes:
       - /app_data/talaria/osrm-data:/data
+    ports:
+      - 3023:5000
 
   db:
     image: talaria-db:latest
